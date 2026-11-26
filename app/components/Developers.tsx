@@ -122,7 +122,7 @@ export default function Developers() {
 
             <div className="dev-fade flex flex-wrap items-center gap-3 mb-10">
               <a
-                href="https://swahilies.readme.io/reference/overview"
+                href="https://doc.swahilies.com/"
                      target="_blank"
                 className="group inline-flex items-center gap-3 pl-6 pr-1.5 py-1.5 rounded-full hover:opacity-95 transition-opacity"
                 style={{ background: "var(--color-accent)", color: "var(--color-primary)" }}
