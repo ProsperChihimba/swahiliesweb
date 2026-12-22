@@ -120,7 +120,7 @@ export default function Developers() {
               clear documentation. Ship payments in days, not months.
             </p>
 
-            <div className="dev-fade flex flex-wrap items-center gap-3 mb-10">
+            <div className="dev-fade flex flex-wrap items-center gap-3 mb-4">
               <a
                 href="https://doc.swahilies.com/"
                      target="_blank"
@@ -139,7 +139,7 @@ export default function Developers() {
               </a>
 
               <a 
-                href="https://swahilies-dashboard-merchant.vercel.app/signup"
+                href="https://clients.swahilies.com/signup"
                 target="_blank"
                 className="inline-flex items-center gap-2 px-5 py-2.5 text-[0.95rem] font-semibold rounded-full transition-colors hover:bg-white/10"
                 style={{
@@ -151,6 +151,17 @@ export default function Developers() {
                 <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
               </a>
             </div>
+
+            <p className="dev-fade text-[0.9rem] text-white/60 mb-10">
+              Already have an account?{" "}
+              <a
+                href="https://clients.swahilies.com/login"
+                target="_blank"
+                className="font-semibold text-white/90 underline-offset-4 hover:text-white hover:underline transition-colors"
+              >
+                Log in
+              </a>
+            </p>
 
             {/* Use cases */}
             <div className="dev-fade">

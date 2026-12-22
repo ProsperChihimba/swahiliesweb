@@ -163,16 +163,27 @@ export default function Footer() {
                 +255 682 411 725
               </a>
             </div>
-            <a
-              href="https://swahilies-dashboard-merchant.vercel.app/signup"
-              className="inline-flex items-center px-5 py-2.5 text-[0.78rem] font-semibold tracking-[0.14em] uppercase rounded-full hover:opacity-90 transition-opacity"
-              style={{
-                background: "var(--color-accent)",
-                color: "var(--color-primary)",
-              }}
-            >
-              Start integrating
-            </a>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <span className="text-[0.92rem] text-white/60">
+                Have an account?{" "}
+                <a
+                  href="https://clients.swahilies.com/login"
+                  className="font-semibold text-white/90 underline-offset-4 hover:text-white hover:underline transition-colors"
+                >
+                  Log in
+                </a>
+              </span>
+              <a
+                href="https://clients.swahilies.com/signup"
+                className="inline-flex items-center px-5 py-2.5 text-[0.78rem] font-semibold tracking-[0.14em] uppercase rounded-full hover:opacity-90 transition-opacity"
+                style={{
+                  background: "var(--color-accent)",
+                  color: "var(--color-primary)",
+                }}
+              >
+                Start integrating
+              </a>
+            </div>
           </div>
         </div>
 
